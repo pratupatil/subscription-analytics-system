@@ -1,0 +1,32 @@
+{
+  "organizations": [
+    {
+      "id": "org1",
+      "name": "Company A",
+      "teams": [
+        {
+          "id": "team1",
+          "name": "Engineering",
+          "subscriptions": [
+            {
+              "id": "sub1",
+              "provider": "AWS",
+              "product": "EC2",
+              "pricingModel": { "unit": "hours", "rate": 2 }
+            },
+            {
+              "id": "sub2",
+              "provider": "HubSpot",
+              "product": "CRM",
+              "pricingModel": { "unit": "users", "rate": 100 }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "usageRecords": [
+    { "subscriptionId": "sub1", "usage": 100, "date": "2026-03-01" },
+    { "subscriptionId": "sub2", "usage": 10, "date": "2026-03-05" }
+  ]
+}
